@@ -50,9 +50,9 @@
    "selector": ".phtile",
    "anchor": "bottom",
    "note": "soil pH tile stacked above SOIL (replaced the PLANT POWER POINTS strapline, 2026-11-24)",
-   "topPct": 57.5,
-   "expectPx": 345.0,
-   "expectFromBottom": 255.0
+   "topPct": 57.35,
+   "expectPx": 344.1,
+   "expectFromBottom": 255.9
   },
   {
    "selector": ".plaque",
