@@ -56,6 +56,8 @@ const PARTS = [
     st.textContent = '.card[data-kit] .tcard>*{visibility:visible}.stamp{display:none!important}';
     document.head.appendChild(st);
     c.querySelectorAll('img[data-psrc]').forEach(im => { if (!im.getAttribute('src')) im.src = im.dataset.psrc; });
+      /* holo / edition art is deferred onto data-bg until a card is near the top; apply it */
+      c.querySelectorAll('[data-bg]').forEach(el => { el.style.cssText += ';' + el.dataset.bg; el.removeAttribute('data-bg'); });
     return PLANTS[i].common + ' — ' + PLANTS[i].latin;
   }, CARD);
   if (!name) { console.error('no card matches ' + CARD); process.exit(1); }
@@ -113,6 +115,22 @@ const PARTS = [
     parts: parts.map(({ id, label, sel, pct }) => ({ id, label, selector: sel, file: id + '.png', ...pct })),
   };
   fs.writeFileSync(path.join(OUT, 'parts.json'), JSON.stringify(manifest, null, 1));
+  /* trim each layer to its visible pixels and move its box to match: a part's DOM box
+     can be far bigger than what it draws (.growth spans the whole inner frame) */
+  require('child_process').execFileSync('python3', ['-I', '-c', `
+import json,sys
+from PIL import Image
+d=sys.argv[1];m=json.load(open(d+'/parts.json'))
+for p in m['parts']:
+    im=Image.open(d+'/'+p['file']).convert('RGBA');bb=im.split()[3].point(lambda v:255 if v>8 else 0).getbbox()
+    if not bb: continue
+    W,H=im.size;sx=W/p['width'];sy=H/p['height']
+    p['left']=round(p['left']+bb[0]/sx,3);p['top']=round(p['top']+bb[1]/sy,3)
+    p['width']=round((bb[2]-bb[0])/sx,3);p['height']=round((bb[3]-bb[1])/sy,3)
+    im.crop(bb).save(d+'/'+p['file'],optimize=True)
+json.dump(m,open(d+'/parts.json','w'),indent=1,ensure_ascii=False)
+`, OUT]);
+  Object.assign(manifest, JSON.parse(fs.readFileSync(path.join(OUT, 'parts.json'), 'utf8')));
   console.log(`${name}: base + ${parts.length} parts -> ${OUT}`);
   for (const x of manifest.parts) console.log(`  ${x.id.padEnd(8)} left ${x.left}% top ${x.top}% w ${x.width}% h ${x.height}%`);
 })();

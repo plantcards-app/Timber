@@ -568,7 +568,7 @@
      it follows .tphoto's box, not .tinner's — see the photo-window note above */
   .tphoto::after{content:"";position:absolute;inset:0;pointer-events:none;
     background:linear-gradient(180deg,rgba(20,32,16,.36) 0%,rgba(20,32,16,.10) 14%,transparent 22% 80%,rgba(15,25,12,.22) 100%)}
-  .thead{position:absolute;top:3.2%;left:4.5%;right:22%;z-index:2}
+  .thead{position:absolute;top:2.13%;left:4.86%;right:21.64%;z-index:2}
   .thead h2{margin:0;font-size:21px;font-weight:700;color:#f6ecd2;line-height:1.04;letter-spacing:0;
     text-shadow:0 1px 6px rgba(15,32,15,.9),0 0 18px rgba(15,32,15,.55)}
   .thead .bot{font-size:10px;font-style:italic;color:#eee3bd;margin-top:3px;
@@ -578,7 +578,8 @@
     border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:3.5px 11px;
     display:inline-flex;align-items:center;gap:4px;margin-top:8px;box-shadow:0 2px 6px rgba(0,0,0,.45)}
   .tcard .say:active,.tcard .say.speaking{background:#1478b8}
-  .growth{position:absolute;inset:0;z-index:2;pointer-events:none;font-family:Georgia,serif;color:#f2e8c8}
+  .growth{position:absolute;inset:0;z-index:2;pointer-events:none;font-family:Georgia,serif;color:#f2e8c8;
+    transform:translate(1.19%,-1.004%) scale(1.02);transform-origin:90.35% 15.27%}
   .growth .end{position:absolute;font-size:9px;text-shadow:0 1px 4px rgba(0,0,0,.85)}
   .growth .axis{position:absolute;width:1.5px;background:#efe5c2;box-shadow:0 0 3px rgba(0,0,0,.7)}
   .growth .tick{position:absolute;height:1.5px;background:#efe5c2;box-shadow:0 0 3px rgba(0,0,0,.7)}
@@ -588,7 +589,7 @@
   .growth .mk{position:absolute;width:17px;aspect-ratio:44/40;
     background:url("art/growth-diamond.png") no-repeat center/100% 100%;
     filter:drop-shadow(0 1px 3px rgba(0,0,0,.55))}
-  .crest{position:absolute;left:80.33%;top:2.92%;width:17.23%;z-index:3;text-align:center;
+  .crest{position:absolute;left:80.88%;top:2.13%;transform:scale(.928);transform-origin:0 0;width:17.23%;z-index:3;text-align:center;
     aspect-ratio:190/212;background:url("art/crest-blank.webp") no-repeat center/100% 100%;
     filter:drop-shadow(0 2px 5px rgba(0,0,0,.35))}
   .crest .hnum{position:absolute;left:0;right:0;top:29%;text-align:center;font-family:Georgia,serif;
@@ -654,8 +655,8 @@
   .railval .v{position:absolute;inset:0;display:grid;place-items:center;
     writing-mode:vertical-rl;transform:rotate(180deg);
     font-size:12px;letter-spacing:1px;color:#e7ddb9;white-space:nowrap}
-  .rail-h{left:2.72%;top:43.77%;width:7.62%;height:10.16%;background-image:url("art/rail-patch-h.png")}
-  .rail-s{left:2.72%;top:68.52%;width:7.62%;height:10.28%;background-image:url("art/rail-patch-s.png")}
+  .rail-h{left:3.55%;top:43.22%;width:7.62%;height:10.16%;background-image:url("art/rail-patch-h.png")}
+  .rail-s{left:3.85%;top:68.66%;width:7.62%;height:10.28%;background-image:url("art/rail-patch-s.png")}
   /* The PLANT POWER POINTS heading that sat here (top 58.28%) was removed 2026-11-24
      at Oscar's request — "completely redundant compared to factual info". */
   /* PHOTO CAPTION — Oscar, 2026-10-04: "the amsonia needs like a little label at the
@@ -680,16 +681,24 @@
      plaque-full 700x446, soil-full 172x344, band-full 900x118 — and the holo overrides
      in art/holo/ are byte-for-byte the same three shapes, so one ratio serves both.
      --panel-art is the hook a holo card writes its own artwork into (see renderCard). */
+  /* LAYOUT 2026-11-28 — Oscar's Card Layout Board proposal (Mahonia 'Winter Sun'),
+     built as dragged except where he chose otherwise: the safety flag stays as it was
+     (it must cover the rosette), and plaque / pH / Soil keep even gaps (~4px) instead
+     of touching, which made the plaque 1.0462x (he dragged 1.074x) and lifted pH and
+     Soil about 1% so Soil ends level with the plaque, clear of the band. Panels are
+     SCALED with transform (origin top-left), not widened, so their px text grows with
+     their art. The band now covers the frame's baked DOUBLE TAP TO MASTER line — his
+     call, made knowing it removes the card's only double-tap hint. */
   .plaque::before,.soilp::before,.band::before{content:'';position:absolute;inset:0;
     background:var(--panel-art) no-repeat center;background-size:100% 100%;pointer-events:none}
-  .plaque{position:absolute;left:15.14%;top:60.02%;width:63.46%;z-index:3;
+  .plaque{position:absolute;left:12.54%;top:60.72%;transform:scale(1.0462);transform-origin:0 0;width:63.46%;z-index:3;
     aspect-ratio:700/446;--panel-art:url("art/plaque-full.webp")}
-  .soilp{position:absolute;left:80.33%;top:66.55%;width:15.59%;z-index:3;
+  .soilp{position:absolute;left:80.55%;top:68.57%;width:15.59%;z-index:3;
     aspect-ratio:172/344;--panel-art:url("art/soil-full.webp")}
   /* pH tile: same column as SOIL, stacked above it with the same ~4px gap the panels
      keep elsewhere; top 56.4% clears the growth rail's "Slow" label (~53.6%). Frame =
      the soil art's 18px edge as a border-image, parchment = the patch swatch. */
-  .phtile{position:absolute;left:80.33%;top:56.4%;width:15.59%;height:9.5%;z-index:3;
+  .phtile{position:absolute;left:79.58%;top:57.5%;transform:scale(1.1365);transform-origin:0 0;width:15.59%;height:9.5%;z-index:3;
     box-sizing:border-box;border:6px solid transparent;
     border-image:var(--panel-art,url("art/soil-full.webp")) 18 / 6px stretch;
     background:url(art/parch-swatch.png) 0 0/72px 64px;background-clip:padding-box;
@@ -708,7 +717,7 @@
     border-top:4px solid #1c3a26;transform:translateX(-3px)}
   .ph-ends{display:flex;justify-content:space-between;font-size:5.5px;font-style:italic;color:#5d5230;
     margin-top:1px;padding:0 2px;line-height:1}
-  .band{position:absolute;left:14.32%;top:88.33%;width:81.60%;z-index:3;
+  .band{position:absolute;left:13.16%;top:90.72%;transform:scale(1.0346);transform-origin:0 0;width:81.60%;z-index:3;
     aspect-ratio:900/118;--panel-art:url("art/band-full.webp")}
 
 
@@ -755,12 +764,12 @@
      matching the ::after below — the first attempt placed it inside .band and
      covered the aspect rail instead. */
   .tcard.edition::before{content:'';position:absolute;left:13%;right:3%;top:95.4%;height:2.6%;
-    background:var(--ed-dark,#0b0b0b);z-index:4;pointer-events:none}
+    background:var(--ed-dark,#0b0b0b);z-index:2;pointer-events:none}   /* under the band (z3) since the 2026-11-28 layout covers the strip */
   .tcard.edition::after{content:var(--ed-master-text,"DOUBLE TAP TO MASTER.");position:absolute;
     left:14%;right:4%;top:95.95%;height:1.5%;
     display:grid;place-items:center;
     font-family:Georgia,serif;font-size:7px;letter-spacing:2.6px;text-transform:uppercase;
-    color:var(--ed-ink,#ff9000);z-index:5;pointer-events:none}
+    color:var(--ed-ink,#ff9000);z-index:2;pointer-events:none}
 
   /* ============ MIRRORED (kaleidoscope photo) ============
      Oscar saw this by accident: a side-by-side contact sheet put a photo next to
@@ -986,7 +995,7 @@
     font-family:Georgia,serif;font-size:7px;letter-spacing:2.6px;text-transform:uppercase;
     color:var(--holo-master-ink,#ffeec2);
     text-shadow:var(--holo-shadow,0 1px 2px rgba(50,4,0,1),0 0 5px rgba(70,6,0,.95));
-    z-index:4;pointer-events:none}
+    z-index:2;pointer-events:none}   /* under the band since 2026-11-28 */
   .patch{position:absolute;background:url(art/parch-swatch.png);background-size:72px 64px;
     mask-image:linear-gradient(90deg,transparent,#000 7px,#000 calc(100% - 7px),transparent),
                linear-gradient(180deg,transparent,#000 6px,#000 calc(100% - 6px),transparent);
@@ -1288,7 +1297,7 @@
 
 <script>
 /* ---------- latin pronunciation (built-in speech engine — offline, no files, no deps) ---------- */
-const BUILD='r441 · 2026-11-24 · 308e9da';
+const BUILD='r442 · 2026-11-28 · 105bf4f';
 /* Shown in the menu foot so a phone's version is checkable at a glance — the SW
    serves the previous build once before swapping, which made "which build am I
    on?" a real question. DO NOT EDIT BY HAND: the trailing hash is a digest of

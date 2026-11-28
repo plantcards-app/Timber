@@ -18,65 +18,65 @@
    "selector": ".thead",
    "anchor": "percent",
    "note": "card title + botanical name — scales with the card",
-   "topPct": 3.2,
-   "expectPx": 19.2,
-   "expectFromBottom": 580.8
+   "topPct": 2.13,
+   "expectPx": 12.78,
+   "expectFromBottom": 587.22
   },
   {
    "selector": ".crest",
    "anchor": "top",
    "note": "hardiness crest",
-   "topPct": 2.92,
-   "expectPx": 17.52,
-   "expectFromBottom": 582.48
+   "topPct": 2.13,
+   "expectPx": 12.78,
+   "expectFromBottom": 587.22
   },
   {
    "selector": ".rail-h",
    "anchor": "bottom",
    "note": "height rail patch",
-   "topPct": 43.77,
-   "expectPx": 262.62,
-   "expectFromBottom": 337.38
+   "topPct": 43.22,
+   "expectPx": 259.32,
+   "expectFromBottom": 340.68
   },
   {
    "selector": ".rail-s",
    "anchor": "bottom",
    "note": "spread rail patch",
-   "topPct": 68.52,
-   "expectPx": 411.12,
-   "expectFromBottom": 188.88
+   "topPct": 68.66,
+   "expectPx": 411.96,
+   "expectFromBottom": 188.04
   },
   {
    "selector": ".phtile",
    "anchor": "bottom",
    "note": "soil pH tile stacked above SOIL (replaced the PLANT POWER POINTS strapline, 2026-11-24)",
-   "topPct": 56.4,
-   "expectPx": 338.4,
-   "expectFromBottom": 261.6
+   "topPct": 57.5,
+   "expectPx": 345.0,
+   "expectFromBottom": 255.0
   },
   {
    "selector": ".plaque",
    "anchor": "bottom",
    "note": "stats plaque",
-   "topPct": 60.02,
-   "expectPx": 360.12,
-   "expectFromBottom": 239.88
+   "topPct": 60.72,
+   "expectPx": 364.32,
+   "expectFromBottom": 235.68
   },
   {
    "selector": ".soilp",
    "anchor": "bottom",
    "note": "soil patch",
-   "topPct": 66.55,
-   "expectPx": 399.3,
-   "expectFromBottom": 200.7
+   "topPct": 68.57,
+   "expectPx": 411.42,
+   "expectFromBottom": 188.58
   },
   {
    "selector": ".band",
    "anchor": "bottom",
    "note": "aspect band",
-   "topPct": 88.33,
-   "expectPx": 529.98,
-   "expectFromBottom": 70.02
+   "topPct": 90.72,
+   "expectPx": 544.32,
+   "expectFromBottom": 55.68
   },
   {
    "selector": ".tinner",
@@ -86,5 +86,8 @@
    "expectPx": 11.4,
    "expectFromBottom": 588.6
   }
+ ],
+ "_changes": [
+  "2026-11-28: thead, crest, rails, phtile, plaque, soilp, band moved to Oscar's Card Layout Board layout"
  ]
 }

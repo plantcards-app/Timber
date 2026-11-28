@@ -62,6 +62,8 @@ if (!VARIANTS.length) VARIANTS.push({ n: 'now', c: '' });
       st.textContent = '.card[data-mock] .tcard>*{visibility:visible!important}';
       document.head.appendChild(st);
       c.querySelectorAll('img[data-psrc]').forEach(im => { if (!im.getAttribute('src')) im.src = im.dataset.psrc; });
+      /* holo / edition art is deferred onto data-bg until a card is near the top; apply it */
+      c.querySelectorAll('[data-bg]').forEach(el => { el.style.cssText += ';' + el.dataset.bg; el.removeAttribute('data-bg'); });
       return PLANTS[i].common;
     }, CARD);
     if (!ok) { console.error('no card matches ' + CARD); process.exit(1); }

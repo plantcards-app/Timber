@@ -63,10 +63,13 @@ node tools/card-mock.js --out "$SCRATCH/m" --card "Winter Sun" --crop "0,0,20,14
 - Read the strip with the Read tool, then send it to Oscar with SendUserFile
   (`display: render`) and a one-line caption naming each panel.
 
-Card geometry to hand: the card face is 420x600 template px (rendered ~374 css px
-wide on a 390 phone). Rail centre line x ≈ 7.5%; rail rosette centre ≈ (7.5%, 6.2%);
-plaque 60.02-85.3%; SOIL 66.55-86.05% at x 80.33% w 15.59%; pH tile 56.4-65.9%;
-growth rail "Slow" label ends ≈ 53.6%; band from 88.33%.
+Card geometry to hand (drawn boxes, after the 2026-11-28 layout): the card face is
+420x600 template px (rendered ~374 css px wide on a 390 phone). Rail centre line x ≈ 7.5%;
+rail rosette centre ≈ (7.5%, 6.2%), covered by the safety flag; plaque 12.8-78.7% x,
+60.8-90.1% y; pH tile 79.7-96.9% x, 57.6-68.0% y; SOIL 80.7-96.0% x, 68.7-90.1% y; band
+from 90.8% (it covers the frame's baked DOUBLE TAP TO MASTER line, Oscar's call);
+growth rail "Slow" label ends ≈ 54.2%. Panels are scaled with `transform: scale()`
+(origin top-left) so their px text grows with their art: change the scale, not the width.
 
 ## Before you call it done
 
