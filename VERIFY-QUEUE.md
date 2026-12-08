@@ -42,27 +42,39 @@ applied wholesale.
 
 ## Needs a horticultural call (Oscar)
 
-### 00. Soil pH on all 789 cards is DRAFTED, not checked (2026-11-24)
-Every card now carries `ph` ("OPT (MIN-MAX)") and the front draws it as the pH tile.
-**None of the 789 figures was checked against a source for that plant.** They come
-from `data/ph/ph-draft-table.json`: general horticultural ranges written per genus
-(338 genera) with species overrides where a species is known to differ, filled by
-`tools/apply-ph-draft.js`. Each card's `phSource` says "drafted: general horticultural
-range for <genus/species>, not yet checked against a source", so the unchecked ones
-are findable: `grep -c 'phSource:"drafted' timber.html`.
+### 00. Soil pH: 694 of 789 cards researched from RHS, 95 still drafted (2026-12-08)
+Researched 2026-12-08: 397 taxa looked up on RHS plant profiles and growing guides
+(web search restricted to rhs.org.uk), each recorded with its URL in
+`data/ph/ph-research.json` and applied by `tools/apply-ph-research.js`. RHS states pH
+as classes, mapped as PLANT-BRIEF.md describes (A 5.0 (4.5-6.0) · AN 6.0 (5.0-7.0) ·
+N 6.8 (6.3-7.3) · NK 7.0 (6.5-8.0) · ANK 6.5 (5.0-8.0)); where RHS gives numbers
+(Rhododendron 5.0-6.0, blueberry 4.5-5.5, Calluna up to 6.5, Camellia sasanqua
+5.5-6.5, Prunus cerasifera 6.0-6.5) those are used. Each card's `phSource` names the
+RHS taxon, says species or genus, quotes the RHS wording and gives the URL.
 
-What WAS checked: every figure agrees with its own card's `soil` prose. The cross-check
-in `apply-ph-draft.js` flagged 23 cards; 12 were real disagreements (e.g. Amelanchier
-"lime-free" against a genus default of 6.3) and were overridden to match the card, the
-rest were "not acid" / "avoid acid" phrasing the keyword match misread. `plant-sense`
-now fails the build on an ericaceous / lime-free card whose pH centres above 6.2.
+Judgement calls a checker should know about:
+- Several findings come from a cultivar or sister species page where RHS had no
+  species-level pH (the note says which). Genus-level entries (e.g. Hosta from
+  H. sieboldiana, Heuchera from H. micrantha/villosa) apply one species to the genus.
+- Rodgersia was left drafted: the RHS species page says Acid only, its cultivars say
+  Acid, Alkaline or Neutral.
+- Hedera helix is NK from the RHS ivy guide's "grows best in alkaline soils"; RHS gives
+  no class list for it.
 
-To close: check each card (RHS plant profile soil-pH class at minimum, mapped as
-PLANT-BRIEF.md describes) and replace `phSource` with the URL. Highest value first:
-the ericaceous genera (Rhododendron, Camellia, Pieris, Gaultheria, Skimmia, Vaccinium,
-Calluna, Erica, Kalmia, Leucothoe, Enkianthus) and lime-lovers (Lavandula, Dianthus,
-Syringa, Clematis, Buddleja), where a wrong figure costs a customer a plant. Genus
-defaults are weakest where a genus is wide (Acer, Prunus, Hydrangea, Cornus, Salvia).
+Still drafted (95 cards, `grep -c 'phSource:"drafted' timber.html`): mostly houseplants
+(Monstera, Ficus, Phalaenopsis, Peperomia, Pilea, Begonia, carnivorous plants...)
+where RHS gives no soil pH because they grow in potting mix, plus genus-level hybrids
+with no single RHS answer (Hydrangea hybrids, Anemone, Helleborus, Achillea, Saxifraga,
+Chrysanthemum, Daphne, Leucothoe, Sedum, Viburnum). For houseplants a potting-mix pH
+from a houseplant source would be the honest replacement.
+
+Found while researching, worth Oscar's eye (legal, not pH):
+- Gunnera manicata: RHS says genuine G. manicata is very unlikely to be in UK
+  cultivation; plants sold under that name are likely the hybrid, which with
+  G. tinctoria is banned from sale. https://www.rhs.org.uk/plants/8136/gunnera-manicata/details
+- Parthenocissus quinquefolia (Virginia creeper): RHS lists it as an invasive
+  non-native species in Great Britain.
+  https://www.rhs.org.uk/plants/12349/parthenocissus-quinquefolia/details
 
 ### 0. Wishlist batch 1 — 49 cards built and held, three loose ends
 Ingested 2026-08-13 from `data/incoming/wishlist-batch-01.json` (50 researched
