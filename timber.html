@@ -687,18 +687,24 @@
      of touching, which made the plaque 1.0462x (he dragged 1.074x) and lifted pH and
      Soil about 1% so Soil ends level with the plaque, clear of the band. Panels are
      SCALED with transform (origin top-left), not widened, so their px text grows with
-     their art. The band now covers the frame's baked DOUBLE TAP TO MASTER line — his
+     their art.
+     TIDIED 2026-12-08 (Oscar chose it over keeping the dragged sizes): every panel sits
+     INSIDE the photo window (template 58.6-407.4 px) with one 3px margin — the drag had
+     put the plaque and band over the spine's gold line and the band and pH tile on the
+     right frame trim. One 4px gap between all neighbours; pH and Soil one 70px column;
+     plaque and band share the left edge 61.6px, pH / Soil / band the right edge 404.4px.
+     Cost: plaque 1.0085x, pH and Soil 1.069x, band unscaled. audit-layout rule H holds it. The band now covers the frame's baked DOUBLE TAP TO MASTER line — his
      call, made knowing it removes the card's only double-tap hint. */
   .plaque::before,.soilp::before,.band::before{content:'';position:absolute;inset:0;
     background:var(--panel-art) no-repeat center;background-size:100% 100%;pointer-events:none}
-  .plaque{position:absolute;left:12.54%;top:60.72%;transform:scale(1.0462);transform-origin:0 0;width:63.46%;z-index:3;
+  .plaque{position:absolute;left:14.667%;top:61.5%;transform:scale(1.0085);transform-origin:0 0;width:63.46%;z-index:3;
     aspect-ratio:700/446;--panel-art:url("art/plaque-full.webp")}
-  .soilp{position:absolute;left:80.55%;top:68.57%;width:15.59%;z-index:3;
+  .soilp{position:absolute;left:79.619%;top:66.733%;transform:scale(1.069);transform-origin:0 0;width:15.59%;z-index:3;
     aspect-ratio:172/344;--panel-art:url("art/soil-full.webp")}
   /* pH tile: same column as SOIL, stacked above it with the same ~4px gap the panels
      keep elsewhere; top 56.4% clears the growth rail's "Slow" label (~53.6%). Frame =
      the soil art's 18px edge as a border-image, parchment = the patch swatch. */
-  .phtile{position:absolute;left:79.58%;top:57.35%;transform:scale(1.1365);transform-origin:0 0;width:15.59%;height:9.5%;z-index:3;
+  .phtile{position:absolute;left:79.619%;top:55.917%;transform:scale(1.069);transform-origin:0 0;width:15.59%;height:9.5%;z-index:3;
     box-sizing:border-box;border:6px solid transparent;
     border-image:var(--panel-art,url("art/soil-full.webp")) 18 / 6px stretch;
     background:url(art/parch-swatch.png) 0 0/72px 64px;background-clip:padding-box;
@@ -717,7 +723,7 @@
     border-top:4px solid #1c3a26;transform:translateX(-3px)}
   .ph-ends{display:flex;justify-content:space-between;font-size:5.5px;font-style:italic;color:#5d5230;
     margin-top:1px;padding:0 2px;line-height:1}
-  .band{position:absolute;left:13.16%;top:90.72%;transform:scale(1.0346);transform-origin:0 0;width:81.60%;z-index:3;
+  .band{position:absolute;left:14.667%;top:90.717%;width:81.60%;z-index:3;
     aspect-ratio:900/118;--panel-art:url("art/band-full.webp")}
 
 
@@ -1297,7 +1303,7 @@
 
 <script>
 /* ---------- latin pronunciation (built-in speech engine — offline, no files, no deps) ---------- */
-const BUILD='r443 · 2026-11-28 · 78122fb';
+const BUILD='r444 · 2026-12-08 · 4ff9d80';
 /* Shown in the menu foot so a phone's version is checkable at a glance — the SW
    serves the previous build once before swapping, which made "which build am I
    on?" a real question. DO NOT EDIT BY HAND: the trailing hash is a digest of

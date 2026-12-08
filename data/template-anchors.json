@@ -50,33 +50,33 @@
    "selector": ".phtile",
    "anchor": "bottom",
    "note": "soil pH tile stacked above SOIL (replaced the PLANT POWER POINTS strapline, 2026-11-24)",
-   "topPct": 57.35,
-   "expectPx": 344.1,
-   "expectFromBottom": 255.9
+   "topPct": 55.917,
+   "expectPx": 335.5,
+   "expectFromBottom": 264.5
   },
   {
    "selector": ".plaque",
    "anchor": "bottom",
    "note": "stats plaque",
-   "topPct": 60.72,
-   "expectPx": 364.32,
-   "expectFromBottom": 235.68
+   "topPct": 61.5,
+   "expectPx": 369.0,
+   "expectFromBottom": 231.0
   },
   {
    "selector": ".soilp",
    "anchor": "bottom",
    "note": "soil patch",
-   "topPct": 68.57,
-   "expectPx": 411.42,
-   "expectFromBottom": 188.58
+   "topPct": 66.733,
+   "expectPx": 400.4,
+   "expectFromBottom": 199.6
   },
   {
    "selector": ".band",
    "anchor": "bottom",
    "note": "aspect band",
-   "topPct": 90.72,
-   "expectPx": 544.32,
-   "expectFromBottom": 55.68
+   "topPct": 90.717,
+   "expectPx": 544.3,
+   "expectFromBottom": 55.7
   },
   {
    "selector": ".tinner",
@@ -88,6 +88,7 @@
   }
  ],
  "_changes": [
-  "2026-11-28: thead, crest, rails, phtile, plaque, soilp, band moved to Oscar's Card Layout Board layout"
+  "2026-11-28: thead, crest, rails, phtile, plaque, soilp, band moved to Oscar's Card Layout Board layout",
+  "2026-12-08: tidy — plaque, phtile, soilp, band inside the photo window, even gaps"
  ]
 }

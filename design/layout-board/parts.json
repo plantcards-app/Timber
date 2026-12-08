@@ -1,6 +1,6 @@
 {
  "card": "Mahonia 'Winter Sun' — Mahonia × media 'Winter Sun'",
- "made": "2026-11-28",
+ "made": "2026-12-08",
  "face": {
   "w": 374,
   "h": 598,
@@ -72,40 +72,40 @@
    "label": "Stats plaque",
    "selector": ".plaque",
    "file": "plaque.png",
-   "left": 12.805,
-   "top": 60.803,
-   "width": 65.855,
-   "height": 29.274
+   "left": 14.933,
+   "top": 61.586,
+   "width": 63.596,
+   "height": 28.288
   },
   {
    "id": "ph",
    "label": "pH tile",
    "selector": ".phtile",
    "file": "ph.png",
-   "left": 79.716,
-   "top": 57.588,
-   "width": 17.175,
-   "height": 10.453
+   "left": 79.619,
+   "top": 56.089,
+   "width": 16.121,
+   "height": 9.894
   },
   {
    "id": "soil",
    "label": "Soil panel",
    "selector": ".soilp",
    "file": "soil.png",
-   "left": 80.684,
-   "top": 68.653,
-   "width": 15.314,
-   "height": 21.484
+   "left": 79.619,
+   "top": 66.818,
+   "width": 16.121,
+   "height": 22.99
   },
   {
    "id": "band",
    "label": "Aspect and light band",
    "selector": ".band",
    "file": "band.png",
-   "left": 13.294,
-   "top": 90.806,
-   "width": 84.153,
-   "height": 7.405
+   "left": 14.933,
+   "top": 90.807,
+   "width": 80.93,
+   "height": 7.221
   }
  ]
 }

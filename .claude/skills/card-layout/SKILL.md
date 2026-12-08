@@ -63,13 +63,15 @@ node tools/card-mock.js --out "$SCRATCH/m" --card "Winter Sun" --crop "0,0,20,14
 - Read the strip with the Read tool, then send it to Oscar with SendUserFile
   (`display: render`) and a one-line caption naming each panel.
 
-Card geometry to hand (drawn boxes, after the 2026-11-28 layout): the card face is
-420x600 template px (rendered ~374 css px wide on a 390 phone). Rail centre line x ≈ 7.5%;
-rail rosette centre ≈ (7.5%, 6.2%), covered by the safety flag; plaque 12.8-78.7% x,
-60.8-90.1% y; pH tile 79.7-96.9% x, 57.6-68.0% y; SOIL 80.7-96.0% x, 68.7-90.1% y; band
-from 90.8% (it covers the frame's baked DOUBLE TAP TO MASTER line, Oscar's call);
-growth rail "Slow" label ends ≈ 54.2%. Panels are scaled with `transform: scale()`
-(origin top-left) so their px text grows with their art: change the scale, not the width.
+Card geometry to hand (template px on the 420x600 face, tidy layout 2026-12-08):
+photo window 58.6-407.4 x, 8-573.7 y. Bottom panels sit INSIDE it with a 3px margin and
+4px gaps: plaque 61.6-330.4 x / 369-540.3 y; pH tile 334.4-404.4 x / 335.5-396.4 y; SOIL
+334.4-404.4 x / 400.4-540.4 y; band 61.6-404.4 x / 544.3-589.2 y (it covers the frame's
+baked DOUBLE TAP TO MASTER line, Oscar's call). Rail centre line x ≈ 31.5; the rosette
+under the safety flag; growth rail "Slow" label ends ≈ 325 y. Panels are scaled with
+`transform: scale()` (origin top-left) so their px text grows with their art: change the
+scale, not the width. audit-layout rule H fails the build if the margin, the gaps or the
+shared edges drift by more than 0.6px — move panels as a set, never one alone.
 
 ## Before you call it done
 
