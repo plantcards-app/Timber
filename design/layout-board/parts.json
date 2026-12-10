@@ -1,0 +1,111 @@
+{
+ "card": "Mahonia 'Winter Sun' — Mahonia × media 'Winter Sun'",
+ "made": "2026-12-08",
+ "face": {
+  "w": 374,
+  "h": 598,
+  "ratio": 0.62504
+ },
+ "parts": [
+  {
+   "id": "title",
+   "label": "Name, latin and Listen",
+   "selector": ".thead",
+   "file": "title.png",
+   "left": 17.467,
+   "top": 3.559,
+   "width": 49.37,
+   "height": 10.723
+  },
+  {
+   "id": "crest",
+   "label": "Hardiness crest",
+   "selector": ".crest",
+   "file": "crest.png",
+   "left": 80.343,
+   "top": 1.793,
+   "width": 17.057,
+   "height": 13.155
+  },
+  {
+   "id": "growth",
+   "label": "Growth speed rail",
+   "selector": ".growth",
+   "file": "growth.png",
+   "left": 90.173,
+   "top": 15.145,
+   "width": 5.356,
+   "height": 39.068
+  },
+  {
+   "id": "railH",
+   "label": "Height rail",
+   "selector": ".rail-h",
+   "file": "railH.png",
+   "left": 3.421,
+   "top": 43.139,
+   "width": 7.874,
+   "height": 10.319
+  },
+  {
+   "id": "railS",
+   "label": "Spread rail",
+   "selector": ".rail-s",
+   "file": "railS.png",
+   "left": 3.719,
+   "top": 68.662,
+   "width": 7.874,
+   "height": 10.442
+  },
+  {
+   "id": "flag",
+   "label": "Safety flag",
+   "selector": ".toxflag",
+   "file": "flag.png",
+   "left": 2.256,
+   "top": 2.578,
+   "width": 10.446,
+   "height": 7.287
+  },
+  {
+   "id": "plaque",
+   "label": "Stats plaque",
+   "selector": ".plaque",
+   "file": "plaque.png",
+   "left": 14.933,
+   "top": 61.586,
+   "width": 63.596,
+   "height": 28.288
+  },
+  {
+   "id": "ph",
+   "label": "pH tile",
+   "selector": ".phtile",
+   "file": "ph.png",
+   "left": 79.619,
+   "top": 56.089,
+   "width": 16.121,
+   "height": 9.894
+  },
+  {
+   "id": "soil",
+   "label": "Soil panel",
+   "selector": ".soilp",
+   "file": "soil.png",
+   "left": 79.619,
+   "top": 66.818,
+   "width": 16.121,
+   "height": 22.99
+  },
+  {
+   "id": "band",
+   "label": "Aspect and light band",
+   "selector": ".band",
+   "file": "band.png",
+   "left": 14.933,
+   "top": 90.807,
+   "width": 80.93,
+   "height": 7.221
+  }
+ ]
+}

@@ -95,6 +95,66 @@ const BAR = { start: 40.4, end: 93.2 };   // light bar span, % of band (locked m
         }
       }
 
+      /* G. pH tile (added 2026-11-24 with the tile itself). It sits in the soil
+         column above SOIL, in space that used to be bare photo, so it can only go
+         wrong by touching something: the growth rail's Slow label above it, the
+         SOIL panel below it, the plaque to its left, a photo caption, or its own
+         bar/pointer/labels spilling out of the frame. All measured, 1px tolerance;
+         the SOIL gap must stay at least 2px so the two panels read as two. */
+      {
+        const tile = card.querySelector('.phtile');
+        if (tile) {
+          const t = tile.getBoundingClientRect();
+          const hit = (r, pad = 0) => !(r.right <= t.left - pad || r.left >= t.right + pad || r.bottom <= t.top - pad || r.top >= t.bottom + pad);
+          for (const sel of ['.plaque', '.crest', '.toxflag', '.pcap', '.growth *', '.railval']) {
+            for (const el of card.querySelectorAll(sel)) {
+              const r = el.getBoundingClientRect();
+              if (r.width && r.height && hit({ left: r.left + 1, right: r.right - 1, top: r.top + 1, bottom: r.bottom - 1 }))
+                bad('ph-tile', `pH tile overlaps ${sel} (${(el.textContent || '').trim().slice(0, 20)})`);
+            }
+          }
+          const soil = card.querySelector('.soilp');
+          if (soil) {
+            const gap = soil.getBoundingClientRect().top - t.bottom;
+            if (gap < 2) bad('ph-tile', `pH tile only ${gap.toFixed(1)}px above SOIL (want >= 2px)`);
+          }
+          for (const el of tile.querySelectorAll('*')) {
+            const r = el.getBoundingClientRect();
+            if (!r.width) continue;
+            if (r.left < t.left - 1 || r.right > t.right + 1 || r.top < t.top - 1 || r.bottom > t.bottom + 1)
+              bad('ph-tile', `${el.className} spills out of the pH tile`);
+          }
+        }
+      }
+
+      /* H. panel grid (2026-12-08, the tidy layout Oscar chose). The bottom panels sit
+         INSIDE the photo window with one margin, share edges, and keep one gap. Measured
+         in template px (420x600) so the numbers match the CSS comment in timber.html:
+         margin 3 (±0.6) left and right, gap 4 (±0.6) between every pair of neighbours,
+         plaque and band one left edge, pH / Soil / band one right edge (±0.6). */
+      {
+        const tc = card.querySelector('.tcard'), ph = card.querySelector('.tphoto');
+        const q = s => { const e = card.querySelector(s); return e ? e.getBoundingClientRect() : null; };
+        const pl = q('.plaque'), so = q('.soilp'), bd = q('.band'), pt = q('.phtile');
+        if (tc && ph && pl && so && bd && !tc.classList.contains('fullart')) {
+          const cb = tc.getBoundingClientRect(), kx = 420 / cb.width, ky = 600 / cb.height;
+          const X = v => (v - cb.left) * kx, Y = v => (v - cb.top) * ky, P = ph.getBoundingClientRect();
+          const near = (a, b, what) => { if (Math.abs(a - b) > 0.6) bad('panel-grid', `${what}: ${a.toFixed(1)} vs ${b.toFixed(1)}`); };
+          near(X(pl.left) - X(P.left), 3, 'plaque left margin');
+          near(X(bd.left), X(pl.left), 'band left edge vs plaque');
+          near(X(P.right) - X(so.right), 3, 'Soil right margin');
+          near(X(bd.right), X(so.right), 'band right edge vs Soil');
+          near(X(so.left) - X(pl.right), 4, 'gap plaque to Soil');
+          near(Y(bd.top) - Y(pl.bottom), 4, 'gap plaque to band');
+          near(Y(bd.top) - Y(so.bottom), 4, 'gap Soil to band');
+          if (pt) {
+            near(X(pt.left), X(so.left), 'pH left edge vs Soil');
+            near(X(pt.right), X(so.right), 'pH right edge vs Soil');
+            near(Y(so.top) - Y(pt.bottom), 4, 'gap pH to Soil');
+          }
+        }
+      }
+
       /* A. ink fits box */
       for (const el of card.querySelectorAll('.val-ink, .thead h2, .thead .bot')) {
         const oW = el.scrollWidth - el.clientWidth, oH = el.scrollHeight - el.clientHeight;

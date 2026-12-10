@@ -1,0 +1,2784 @@
+{
+ "_about": "Soil pH researched per taxon, 2026-12-08, from RHS plant profiles and growing guides found by web search. classes: A acid, N neutral, K alkaline, as the RHS states them; range only where the RHS states numbers. Mapped to the card's OPT (MIN-MAX) by tools/apply-ph-research.js.",
+ "taxa": {
+  "Rhododendron luteum": {
+   "classes": "A",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/details?plantid=1613",
+   "note": "RHS: pH Acid",
+   "at": "2026-12-08"
+  },
+  "Rhododendron ponticum": {
+   "classes": "A",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/100610/rhododendron-ponticum/details",
+   "note": "RHS: pH Acid",
+   "at": "2026-12-08"
+  },
+  "Rhododendron": {
+   "classes": "A",
+   "range": "5.0-6.0",
+   "url": "https://www.rhs.org.uk/plants/rhododendron/growing-guide",
+   "note": "RHS growing guide: pH 5.0-6.0; above 6.0 is usually the upper limit",
+   "at": "2026-12-08"
+  },
+  "Pieris japonica": {
+   "classes": "A",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/13000/pieris-japonica/details",
+   "note": "RHS: pH Acid; will not tolerate chalk",
+   "at": "2026-12-08"
+  },
+  "Pieris": {
+   "classes": "A",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/13000/pieris-japonica/details",
+   "note": "genus taken from P. japonica (RHS: Acid)",
+   "at": "2026-12-08"
+  },
+  "Calluna vulgaris": {
+   "classes": "A",
+   "range": "4.5-6.5",
+   "url": "https://www.rhs.org.uk/plants/calluna",
+   "note": "RHS: pH 6.5 or lower, 5.5 ideal; fails at alkaline pH. Lower bound 4.5 is the acid-class floor, not an RHS figure",
+   "at": "2026-12-08"
+  },
+  "Erica × darleyensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/erica/growing-guide",
+   "note": "RHS: acid preferred, tolerates neutral to alkaline",
+   "at": "2026-12-08"
+  },
+  "Vaccinium corymbosum": {
+   "classes": "A",
+   "range": "4.5-5.5",
+   "url": "https://www.rhs.org.uk/plants/18670/vaccinium-corymbosum-f/details",
+   "note": "RHS: acidic soil pH 4.5-5.5",
+   "at": "2026-12-08"
+  },
+  "Skimmia japonica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/17401/skimmia-japonica/details",
+   "note": "RHS: Acid, Alkaline or Neutral; best in neutral or acidic",
+   "at": "2026-12-08"
+  },
+  "Crinodendron hookerianum": {
+   "classes": "A",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/382515/crinodendron-hookerianum-alf-robbins/details",
+   "note": "RHS: pH Acid",
+   "at": "2026-12-08"
+  },
+  "Gentiana sino-ornata": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/7830/gentiana-sino-ornata/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Styrax japonicus": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/75039/styrax-japonicus/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Nyssa sylvatica": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/11640/nyssa-sylvatica/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Camellia sasanqua": {
+   "classes": "A",
+   "range": "5.5-6.5",
+   "url": "https://www.rhs.org.uk/plants/2865/camellia-sasanqua-thunb/details",
+   "note": "RHS species page: acid, best pH 5.5-6.5; several cultivars listed acid or neutral",
+   "at": "2026-12-08"
+  },
+  "Gaultheria mucronata": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/23789/gaultheria-mucronata/details",
+   "note": "RHS: Acid or Neutral; best in acidic peaty soil",
+   "at": "2026-12-08"
+  },
+  "Kalmia latifolia": {
+   "classes": "A",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/9708/kalmia-latifolia/details",
+   "note": "RHS: moist acidic soil; lime hating",
+   "at": "2026-12-08"
+  },
+  "Enkianthus campanulatus": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/6387/enkianthus-campanulatus/details",
+   "note": "RHS: Acid, Neutral",
+   "at": "2026-12-08"
+  },
+  "Leucothoe fontanesiana": {
+   "classes": "A",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10023/leucothoe-fontanesiana/details",
+   "note": "RHS: Acid (cultivar Whitewater listed Acid or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Camellia japonica": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/2845/camellia-japonica/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Fothergilla major": {
+   "classes": "A",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/7267/i-fothergilla-major-i/details",
+   "note": "RHS: Acid",
+   "at": "2026-12-08"
+  },
+  "Cornus canadensis": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/4384/cornus-canadensis/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Lavandula angustifolia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/91398/lavandula-angustifolia/details",
+   "note": "RHS: Acid or Alkaline or Neutral; cultivars prefer neutral to alkaline",
+   "at": "2026-12-08"
+  },
+  "Gaultheria procumbens": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/7679/gaultheria-procumbens/details",
+   "note": "RHS: Acid, Neutral",
+   "at": "2026-12-08"
+  },
+  "Leucothoe axillaris": {
+   "classes": "A",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10017/leucothoe-axillaris/details",
+   "note": "RHS: Acid",
+   "at": "2026-12-08"
+  },
+  "Lavandula stoechas": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/9886/lavandula-stoechas-subsp-stoechas/details",
+   "note": "RHS species: Acid, Alkaline or Neutral (some cultivars Acid or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Dianthus barbatus": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/105495/dianthus-barbatus/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Clematis montana": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3959/clematis-montana/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Syringa meyeri": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/202849/syringa-meyeri/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Buddleja davidii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/2448/buddleja-davidii/details",
+   "note": "RHS: Acid or Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hydrangea macrophylla": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/40792/hydrangea-macrophylla-h/details",
+   "note": "RHS: Acid, Alkaline or Neutral; flower colour follows pH (blue on acid)",
+   "at": "2026-12-08"
+  },
+  "Hydrangea paniculata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/8944/hydrangea-paniculata/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Magnolia stellata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10721/magnolia-stellata/details",
+   "note": "RHS: prefers neutral to acid; grows on moisture-retentive alkaline",
+   "at": "2026-12-08"
+  },
+  "Syringa vulgaris": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/99011/syringa-vulgaris/details",
+   "note": "RHS: Alkaline or Neutral; thrives on chalk",
+   "at": "2026-12-08"
+  },
+  "Acer palmatum": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/225/acer-palmatum/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Rosa rugosa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/119869/rosa-rugosa-rubra-ru/details",
+   "note": "RHS (cultivar Rubra): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hydrangea quercifolia": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/8949/hydrangea-quercifolia/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hydrangea serrata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/25075/hydrangea-serrata/details",
+   "note": "RHS: Acid, Alkaline or Neutral; colour follows pH",
+   "at": "2026-12-08"
+  },
+  "Hydrangea petiolaris": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/8948/hydrangea-petiolaris/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cornus kousa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/4391/cornus-kousa/details",
+   "note": "RHS species: Acid, Alkaline or Neutral (var. chinensis and some cultivars Acid or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Acer shirasawanum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/21085/acer-shirasawanum/details",
+   "note": "RHS species: Acid, Alkaline or Neutral (Moonrise listed Acid or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Acer rubrum": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/276/acer-rubrum/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hydrangea arborescens": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/63034/hydrangea-arborescens-annabelle/details",
+   "note": "RHS (Annabelle): Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Acer pseudoplatanus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/269/acer-pseudoplatanus/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cornus sericea": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/4411/cornus-sericea/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cornus sanguinea": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/4408/cornus-sanguinea/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cornus controversa": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/4387/cornus-controversa/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Magnolia grandiflora": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10699/magnolia-grandiflora/details",
+   "note": "RHS: Acid, Alkaline or Neutral; favours neutral to acid",
+   "at": "2026-12-08"
+  },
+  "Magnolia acuminata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10687/magnolia-acuminata/details",
+   "note": "RHS: Acid, Neutral or Alkaline",
+   "at": "2026-12-08"
+  },
+  "Cornus alba": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/99959/cornus-alba-sibirica-/details",
+   "note": "RHS (Sibirica): Acid or Neutral; some cultivars Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hydrangea aspera": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/41745/hydrangea-aspera-villosa-group/details",
+   "note": "RHS (Villosa Group): Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Euonymus fortunei": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/6980/euonymus-fortunei/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Euonymus alatus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/6969/euonymus-alatus/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Euonymus japonicus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/309796/euonymus-japonicus-green-spire/details",
+   "note": "RHS (Green Spire): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Prunus lusitanica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/14003/prunus-lusitanica/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Prunus laurocerasus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/89674/prunus-laurocerasus-rotundifolia/details",
+   "note": "RHS (Rotundifolia): Acid, Alkaline or Neutral; may be chlorotic on shallow chalk",
+   "at": "2026-12-08"
+  },
+  "Prunus incisa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/13972/prunus-incisa/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Prunus sargentii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/14022/prunus-sargentii/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Prunus cerasifera": {
+   "classes": "AN",
+   "range": "6.0-6.5",
+   "url": "https://www.rhs.org.uk/plants/219667/prunus-cerasifera-golden-sphere-(f)/details",
+   "note": "RHS (Golden Sphere): prefers slightly acidic soil pH 6 to 6.5",
+   "at": "2026-12-08"
+  },
+  "Prunus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/99553/prunus-kanzan-d/details",
+   "note": "RHS (Kanzan): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Pyrus salicifolia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/160790/pyrus-salicifolia/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Malus domestica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/60558/malus-domestica-f/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Malus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/45272/malus-john-downie-c/details",
+   "note": "RHS (John Downie): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Heuchera villosa": {
+   "classes": "N",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/8725/heuchera-villosa/details",
+   "note": "RHS: Neutral",
+   "at": "2026-12-08"
+  },
+  "Clematis armandii": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3923/clematis-armandi/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Clematis cirrhosa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3930/clematis-cirrhosa/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Clematis viticella": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/29466/clematis-viticella/details",
+   "note": "RHS species page: Alkaline or Neutral (cultivar Chatsworth wider)",
+   "at": "2026-12-08"
+  },
+  "Salvia rosmarinus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/384018/salvia-rosmarinus-blue-spire-(ro)/details",
+   "note": "RHS cultivars: Acid, Alkaline or Neutral; not too acidic",
+   "at": "2026-12-08"
+  },
+  "Rosa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/16017/rosa-canina-s/details",
+   "note": "RHS rose entries: Acid, Alkaline or Neutral; humus-rich moist but well-drained",
+   "at": "2026-12-08"
+  },
+  "Heucherella": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/369165/%C3%97-heucherella-catching-fire/details",
+   "note": "RHS cultivars: neutral to slightly acid; Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Symphyotrichum dumosum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/340634/symphyotrichum-dumosum/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Physocarpus opulifolius": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/12876/physocarpus-opulifolius/details",
+   "note": "RHS: Acid, Alkaline or Neutral; best neutral to acidic, may be chlorotic on shallow chalk",
+   "at": "2026-12-08"
+  },
+  "Photinia × fraseri": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/94829/photinia-x-fraseri-red-robin/details",
+   "note": "RHS (Red Robin): Acid, Neutral or Alkaline; some cultivars Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Clematis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/136044/clematis-new-love-h/details",
+   "note": "RHS: most entries Acid, Alkaline or Neutral; some species Alkaline or Neutral only",
+   "at": "2026-12-08"
+  },
+  "Hibiscus syriacus": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/40530/hibiscus-syriacus/details",
+   "note": "RHS species: Acid or Neutral (Red Heart: Alkaline, Neutral)",
+   "at": "2026-12-08"
+  },
+  "Weigela florida": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/91392/weigela-florida-foliis-purpureis/details",
+   "note": "RHS (Foliis Purpureis): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Weigela": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/91392/weigela-florida-foliis-purpureis/details",
+   "note": "genus from W. florida (RHS: Acid, Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Berberis thunbergii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/2183/berberis-thunbergii/details",
+   "note": "RHS: Acid, Alkaline or Neutral; genus unfussy about pH",
+   "at": "2026-12-08"
+  },
+  "Abelia × grandiflora": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/100036/abelia-%C3%97-grandiflora/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Oenothera lindheimeri": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/386413/oenothera-lindheimeri-g/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Elaeagnus × submacrophylla": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/169093/elaeagnus-x-submacrophylla/details",
+   "note": "RHS: Acid, Alkaline or Neutral; may be chlorotic on shallow chalk",
+   "at": "2026-12-08"
+  },
+  "Cryptomeria japonica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/5015/cryptomeria-japonica/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Heuchera": {
+   "classes": "N",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/8715/heuchera-micrantha/details",
+   "note": "RHS: H. micrantha Neutral, H. villosa Neutral; some cultivars Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hosta": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/8824/hosta-sieboldiana/details",
+   "note": "RHS (H. sieboldiana): Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Echinacea": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/168145/echinacea-purpurea-alba/details",
+   "note": "RHS E. purpurea cultivars: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Echinacea purpurea": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/168145/echinacea-purpurea-alba/details",
+   "note": "RHS cultivars: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Rhus typhina": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/20902/rhus-typhina/details",
+   "note": "RHS: Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Sambucus nigra": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/16391/sambucus-nigra/details",
+   "note": "RHS: tolerates extremely chalky sites; Gerda: Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Pittosporum tenuifolium": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/13202/pittosporum-tenuifolium/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Phlox paniculata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/12736/phlox-paniculata/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Nandina domestica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/11327/nandina-domestica/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Monarda didyma": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/360745/monarda-didyma-bee-true-(-mon0005btr-pbr)-(bee-you-series)/details",
+   "note": "RHS cultivars: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Mahonia × media": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/98703/mahonia-x-media-charity/details",
+   "note": "RHS (Charity): Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Ilex crenata": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/9122/ilex-crenata/details",
+   "note": "RHS: Acid or Neutral; prefers slightly acidic",
+   "at": "2026-12-08"
+  },
+  "Cotinus coggygria": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/4552/cotinus-coggygria/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cotinus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/4552/cotinus-coggygria/details",
+   "note": "genus from C. coggygria (RHS: Acid, Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Euphorbia × martini": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/90192/euphorbia-%C3%97-martini/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Yucca gloriosa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/19168/yucca-gloriosa/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Robinia pseudoacacia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/15914/robinia-pseudoacacia/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hamamelis × intermedia": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/33684/hamamelis-%C3%97-intermedia/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Viburnum opulus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/18919/viburnum-opulus/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Anemone × hybrida": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/92654/anemone-hybrida/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Achillea millefolium": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/161992/achillea-millefolium-red-velvet/details",
+   "note": "RHS cultivars: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Vinca minor": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/18973/vinca-minor/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Pinus mugo": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/13101/pinus-mugo/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cordyline australis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/4361/cordyline-australis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Escallonia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/96211/escallonia-apple-blossom/details",
+   "note": "RHS (Iveyi, Pride of Donard): Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Fuchsia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/168530/fuchsia-bernisser-hardy/details",
+   "note": "RHS hardy fuchsias: Acid, Alkaline or Neutral (Major Heaphy Acid, Neutral)",
+   "at": "2026-12-08"
+  },
+  "Helleborus × hybridus": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/344211/helleborus-%C3%97-hybridus-harvington-black/details",
+   "note": "RHS Harvington hybrids: Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Geranium": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/153768/geranium-rozanne-gerwat-pbr/details",
+   "note": "RHS (Rozanne): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Viola": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/18990/viola-cornuta/details",
+   "note": "RHS (V. cornuta): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Tiarella": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/18215/tiarella-cordifolia/details",
+   "note": "RHS (T. cordifolia): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Sorbus": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/17539/sorbus-aucuparia/details",
+   "note": "RHS (S. aucuparia): Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Coprosma": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/343006/i-coprosma-repens-i-pacific-dawn/details",
+   "note": "RHS C. repens cultivars: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Coprosma repens": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/343006/i-coprosma-repens-i-pacific-dawn/details",
+   "note": "RHS cultivars: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Sarracenia": {
+   "classes": "A",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/16461/sarracenia/details",
+   "note": "RHS: Acid; acidic peat-free medium and lime-free water",
+   "at": "2026-12-08"
+  },
+  "Pyracantha": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/pyracantha/growing-guide",
+   "note": "RHS: any moderately fertile soil; Orange Glow Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Dianthus": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/74266/dianthus-chetwyn-doris-p/details",
+   "note": "RHS pinks (Chetwyn Doris): Alkaline or Neutral; well-drained neutral to alkaline",
+   "at": "2026-12-08"
+  },
+  "Choisya ternata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3766/choisya-ternata/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Choisya × dewitteana": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3766/choisya-ternata/details",
+   "note": "taken from parent C. ternata (RHS: Acid, Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Ajuga reptans": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/742/ajuga-reptans/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Leycesteria formosa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10061/leycesteria-formosa/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Griselinia littoralis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/8123/griselinia-littoralis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cercis canadensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/28979/cercis-canadensis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Callistemon citrinus": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/2687/callistemon-citrinus/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Caryopteris × clandonensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/92602/caryopteris-%C3%97-clandonensis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Ceratostigma willmottianum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3411/ceratostigma-willmottianum/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Liquidambar styraciflua": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10334/liquidambar-styraciflua/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Saxifraga × urbium": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/77470/saxifraga-x-urbium-11/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Salvia officinalis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/92970/salvia-officinalis-tricolor-v/details",
+   "note": "RHS (Tricolor): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hylotelephium spectabile": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/159311/hylotelephium-spectabile/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hylotelephium": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/159311/hylotelephium-spectabile/details",
+   "note": "genus from H. spectabile (RHS: Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Lomandra longifolia": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10424/lomandra-longifolia/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Albizia julibrissin": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/26447/albizia-julibrissin/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Corylus avellana": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/4511/corylus-avellana-f/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Eucalyptus gunnii": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/6888/eucalyptus-gunnii/details",
+   "note": "RHS: Acid or Neutral; slightly acidic soil",
+   "at": "2026-12-08"
+  },
+  "Ligustrum ovalifolium": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/78015/ligustrum-ovalifolium-aureum-v/details",
+   "note": "RHS (Aureum): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Ginkgo biloba": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/7990/ginkgo-biloba/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Fagus sylvatica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/7127/fagus-sylvatica/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Alstroemeria": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/315669/alstroemeria-indian-summer-tesronto-summer-paradise-summer-series/details",
+   "note": "RHS (Indian Summer): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Muehlenbeckia complexa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/11221/muehlenbeckia-complexa/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hypericum × inodorum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/178180/hypericum-inodorum-rheingold/details",
+   "note": "RHS cultivars: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Lonicera periclymenum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10508/lonicera-periclymenum/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hedera helix": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/ivy/growing-guide",
+   "note": "RHS ivy guide: common ivy grows best in alkaline soils (other ivies suggested for acid)",
+   "at": "2026-12-08"
+  },
+  "Parrotia persica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/12341/parrotia-persica/details",
+   "note": "RHS: Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Parthenocissus tricuspidata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/12350/parthenocissus-tricuspidata/details",
+   "note": "RHS: Acid, Alkaline, Neutral (Veitchii Acid, Neutral)",
+   "at": "2026-12-08"
+  },
+  "Agapanthus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/618/agapanthus-africanus-l-hoffmanns/details",
+   "note": "RHS (A. africanus and cultivars): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Heptacodium miconioides": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/75426/heptacodium-miconioides/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Delphinium": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/5398/i-delphinium-elatum-i/details",
+   "note": "RHS (D. elatum): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Koelreuteria paniculata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/details?plantid=1101",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Deutzia × hybrida": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/95265/deutzia-%C3%97-hybrida-mont-rose/details",
+   "note": "RHS (Mont Rose): Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Astilbe": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/1825/i-astilbe-chinensis-i/details",
+   "note": "RHS (A. chinensis): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Kniphofia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/9766/kniphofia-uvaria/details",
+   "note": "RHS (K. uvaria): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Origanum vulgare": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/11923/origanum-vulgare/details",
+   "note": "RHS: Acid, Alkaline or Neutral; prefers alkaline",
+   "at": "2026-12-08"
+  },
+  "Carex oshimensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/45191/carex-oshimensis-evergold-(v)/details",
+   "note": "RHS (Evergold): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Spiraea japonica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/23532/spiraea-japonica/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Spiraea": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/23532/spiraea-japonica/details",
+   "note": "genus from S. japonica (RHS: Acid, Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Pennisetum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/43920/pennisetum-alopecuroides/details",
+   "note": "RHS (P. alopecuroides): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hesperantha coccinea": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/368978/hesperantha-coccinea-simply-pink/details",
+   "note": "RHS cultivars: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Potentilla fruticosa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/199950/potentilla-fruticosa-lovely-pink/details",
+   "note": "RHS cultivars: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Dasiphora fruticosa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/199950/potentilla-fruticosa-lovely-pink/details",
+   "note": "same plant as Potentilla fruticosa (RHS cultivars: Acid, Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Cercis chinensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/62222/cercis-chinensis-avondale/details",
+   "note": "RHS (Avondale): Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Mahonia japonica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10734/i-mahonia-japonica-i/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Chamaecyparis pisifera": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3669/chamaecyparis-pisifera/details",
+   "note": "RHS: Acid, Alkaline or Neutral; prefers slightly acidic (most cultivars Acid, Neutral)",
+   "at": "2026-12-08"
+  },
+  "Carpinus betulus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3136/carpinus-betulus/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Fatsia japonica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/7147/fatsia-japonica/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Fatsia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/7147/fatsia-japonica/details",
+   "note": "genus from F. japonica (RHS: Acid, Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Gunnera manicata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/8136/gunnera-manicata/details",
+   "note": "RHS: Acid, Alkaline or Neutral; RHS warns plants sold as G. manicata are likely the banned hybrid",
+   "at": "2026-12-08"
+  },
+  "Indigofera himalayensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/241766/indigofera-himalayensis-silk-road/details",
+   "note": "RHS (Silk Road): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Viburnum tinus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/18950/viburnum-tinus/details",
+   "note": "RHS: Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Paeonia lactiflora": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/12123/paeonia-lactiflora/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Paeonia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/12123/paeonia-lactiflora/details",
+   "note": "genus from P. lactiflora (RHS: Acid, Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Cuprocyparis leylandii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/190606/%C3%97cuprocyparis-leylandii/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Musa basjoo": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/11230/musa-basjoo/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Salix integra": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/66597/flamingo-willow/details",
+   "note": "RHS (Hakuro-nishiki): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Plumbago auriculata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/13333/plumbago-auriculata/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Olea europaea": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/11735/olea-europaea-f/details",
+   "note": "RHS: Acid, Alkaline or Neutral; chalk, clay, loam, sand",
+   "at": "2026-12-08"
+  },
+  "Eryngium × olivierianum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/524846/eryngium-olivierianum/details",
+   "note": "RHS: Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Lonicera × purpusii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/90219/lonicera-x-purpusii/details",
+   "note": "RHS: Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Ligularia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10083/ligularia-dentata/details",
+   "note": "RHS (L. dentata): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Osmanthus heterophyllus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/11988/osmanthus-heterophyllus/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Uncinia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/18608/uncinia-rubra/details",
+   "note": "RHS (U. rubra): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Rhaphiolepis × delacourii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/139612/rhaphiolepis-x-delacourii-spring-time/details",
+   "note": "RHS cultivars: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Veronica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/100995/veronica-spicata/details",
+   "note": "RHS (V. spicata): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Dahlia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/96238/dahlia-bishop-of-llandaff-p/details",
+   "note": "RHS dahlia entries: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hebe": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/388293/veronica-great-orme-h/details",
+   "note": "RHS (Great Orme): Alkaline or Neutral; RHS hebe guide: suits chalky and alkaline soils",
+   "at": "2026-12-08"
+  },
+  "Cyclamen persicum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/101163/cyclamen-persicum/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Abelia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/95223/abelia-edward-goucher/details",
+   "note": "RHS (Edward Goucher): Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Philadelphus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/96574/philadelphus-belle-etoile/details",
+   "note": "RHS (Belle Etoile): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Miscanthus sinensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/95355/miscanthus-sinensis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cercidiphyllum japonicum": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3415/cercidiphyllum-japonicum/details",
+   "note": "RHS: Acid or Neutral; best colour on neutral or acid",
+   "at": "2026-12-08"
+  },
+  "Taxus baccata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/18001/taxus-baccata/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Dryopteris erythrosora": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/25899/dryopteris-erythrosora/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Liriope muscari": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10344/liriope-muscari/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Euphorbia characias": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/32728/euphorbia-characias/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Viburnum × bodnantense": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/92788/viburnum-%C3%97-bodnantense/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Davidia involucrata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/5364/davidia-involucrata/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Phlomis italica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/25155/phlomis-italica/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cotoneaster horizontalis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/4619/cotoneaster-horizontalis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Sorbaria sorbifolia": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/17517/sorbaria-sorbifolia/details",
+   "note": "RHS: Neutral or Alkaline",
+   "at": "2026-12-08"
+  },
+  "Salix × sepulcralis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/81798/salix-sepulcralis-var-chrysocoma/details",
+   "note": "RHS (var. chrysocoma): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Liatris spicata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10064/liatris-spicata/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Liriodendron tulipifera": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10338/liriodendron-tulipifera/details",
+   "note": "RHS: Acid or Neutral; lime-free soil advised",
+   "at": "2026-12-08"
+  },
+  "Jasminum officinale": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/9454/jasminum-officinale/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Edgeworthia chrysantha": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/86001/edgeworthia-chrysantha/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cistus × pulverulentus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/93715/cistus-pulverulentus/details",
+   "note": "RHS: Acid, Alkaline or Neutral; may be chlorotic on chalk",
+   "at": "2026-12-08"
+  },
+  "Scabiosa columbaria": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/16772/scabiosa-columbaria/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Eriobotrya japonica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/6735/eriobotrya-japonica-(f)/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Alchemilla mollis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/774/alchemilla-mollis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Amelanchier lamarckii": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/26602/amelanchier-lamarckii/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Aucuba japonica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/148757/aucuba-japonica/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Laurus nobilis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/advice/profile?pid=763",
+   "note": "RHS lists it among plants for chalky (alkaline) soils; no acid restriction stated",
+   "at": "2026-12-08"
+  },
+  "Berberis darwinii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/2105/berberis-darwinii/details",
+   "note": "RHS: Acid, Neutral or Alkaline; any soil except waterlogged",
+   "at": "2026-12-08"
+  },
+  "Arbutus unedo": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/1473/arbutus-unedo/details",
+   "note": "RHS: Acid, Neutral or Alkaline",
+   "at": "2026-12-08"
+  },
+  "Dicksonia antarctica": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/5794/dicksonia-antarctica/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Aronia melanocarpa": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/1610/aronia-melanocarpa/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Chaenomeles speciosa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3463/chaenomeles-speciosa/details",
+   "note": "RHS: Acid, Alkaline, Neutral; may be chlorotic on very alkaline soil",
+   "at": "2026-12-08"
+  },
+  "Wisteria sinensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/19126/wisteria-sinensis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Trachelospermum jasminoides": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/18287/trachelospermum-jasminoides/details",
+   "note": "RHS: Acid, Alkaline or Neutral; prefers neutral to alkaline",
+   "at": "2026-12-08"
+  },
+  "Verbena bonariensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/42079/verbena-bonariensis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Ceanothus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/97563/ceanothus-concha/details",
+   "note": "RHS (Concha): Alkaline, Neutral or Acid",
+   "at": "2026-12-08"
+  },
+  "Quercus robur": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/14294/i-quercus-robur-i/details",
+   "note": "RHS: Acid, Alkaline or Neutral; lime tolerant",
+   "at": "2026-12-08"
+  },
+  "Argyrocytisus battandieri": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/156323/argyrocytisus-battandieri/details",
+   "note": "RHS: Acid, Alkaline, Neutral; may be chlorotic on shallow chalk",
+   "at": "2026-12-08"
+  },
+  "Salvia guaranitica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/16336/salvia-guaranitica/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Tetrapanax papyrifer": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/18051/tetrapanax-papyrifer/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Calycanthus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/352540/calycanthus-aphrodite/details",
+   "note": "RHS (Aphrodite): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Epimedium × perralchicum": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/93756/epimedium-%C3%97-perralchicum/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Catalpa × erubescens": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/98518/catalpa-erubescens-purpurea/details",
+   "note": "RHS (Purpurea): Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Lonicera henryi": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10471/lonicera-henryi/details",
+   "note": "RHS: Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Solanum laxum": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/150760/i-solanum-laxum-i-album/details",
+   "note": "RHS (Album): Alkaline or Neutral; neutral to slightly alkaline soil",
+   "at": "2026-12-08"
+  },
+  "Parthenocissus quinquefolia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/12349/parthenocissus-quinquefolia/details",
+   "note": "RHS: Acid, Alkaline or Neutral; listed invasive non-native in GB",
+   "at": "2026-12-08"
+  },
+  "Lotus hirsutus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/80172/lotus-hirsutus/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Houttuynia cordata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/8842/houttuynia-cordata/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Sempervivum arachnoideum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/17075/sempervivum-arachnoideum/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Erigeron karvinskianus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/32487/i-erigeron-karvinskianus-i/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Allium karataviense": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/832/allium-karataviense/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Astrantia major": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/124793/astrantia-major-roma/details",
+   "note": "RHS (Roma and other cultivars): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Astrantia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/124793/astrantia-major-roma/details",
+   "note": "RHS Astrantia entries: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Butia capitata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/28123/butia-capitata/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Lithodora diffusa": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/48275/lithodora-diffusa-heavenly-blue/details",
+   "note": "RHS: Acid or Neutral; humus-rich acid soil",
+   "at": "2026-12-08"
+  },
+  "Rhodanthemum hosmariense": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/41739/rhodanthemum-hosmariense/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Imperata cylindrica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/94352/imperata-cylindrica-rubra/details",
+   "note": "RHS (Rubra): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Artemisia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/92327/artemisia-powis-castle/details",
+   "note": "RHS (Powis Castle): Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Cephalanthus occidentalis": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3381/cephalanthus-occidentalis/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Erysimum": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/91464/erysimum-bowless-mauve/details",
+   "note": "RHS (Bowles s Mauve): Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Vitex agnus-castus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/43844/vitex-agnus-castus/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Vitex": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/43844/vitex-agnus-castus/details",
+   "note": "genus from V. agnus-castus (RHS: Acid, Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Forsythia × intermedia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/94712/forsythia-intermedia/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Pinus koraiensis": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/13092/i-pinus-koraiensis-i/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cedrus atlantica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3288/cedrus-atlantica/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Sanguisorba": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/16403/sanguisorba-officinalis/details",
+   "note": "RHS (S. officinalis): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Helleborus × ericsmithii": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/56783/helleborus-x-ericsmithii/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Exochorda × macrantha": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/51090/exochorda-x-macrantha-the-bride/details",
+   "note": "RHS (The Bride): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cupressus macrocarpa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/92589/cupressus-macrocarpa-goldcrest/details",
+   "note": "RHS (Goldcrest): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cedrus deodara": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3295/cedrus-deodara/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Juniperus virginiana": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/9636/juniperus-virginiana/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Disporum sessile": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/89628/disporum-sessile-variegatum-v/details",
+   "note": "RHS (Variegatum): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Oenothera stricta": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/69658/oenothera-stricta-sulphurea/details",
+   "note": "RHS (Sulphurea): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Coronilla emerus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/4420/coronilla-emerus/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Nemesia": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/nemesia/how-to-grow-nemesia",
+   "note": "RHS: fertile soil, preferably acidic; Aroma cultivar Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cyclamen hederifolium": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/5145/cyclamen-hederifolium/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Daphne × transatlantica": {
+   "classes": "N",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/167598/daphne-x-transatlantica/details",
+   "note": "RHS species: Neutral (Eternal Fragrance cultivars Acid, Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Galium odoratum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/7595/galium-odoratum/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Phygelius aequalis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/97696/i-phygelius-aequalis-i-yellow-trumpet/details",
+   "note": "RHS cultivars: Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Acanthus hungaricus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/154/acanthus-hungaricus-long-leaved-bear-s-breech-long-leaved-bear-s-breeches/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Acanthus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/154/acanthus-hungaricus-long-leaved-bear-s-breech-long-leaved-bear-s-breeches/details",
+   "note": "genus from A. hungaricus (RHS: Acid, Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Campsis grandiflora": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/28745/i-campsis-grandiflora-i/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Veronicastrum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/18873/i-veronicastrum-virginicum-i/details",
+   "note": "RHS (V. virginicum): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Buxus sempervirens": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/2579/buxus-sempervirens/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Lagerstroemia indica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/100448/lagerstroemia-indica/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Lagerstroemia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/100448/lagerstroemia-indica/details",
+   "note": "genus from L. indica (RHS: Acid, Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Picea glauca": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/83270/picea-glauca-var-albertiana-conica/details",
+   "note": "RHS (var. albertiana Conica): Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Araucaria araucana": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/1456/araucaria-araucana/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Teucrium fruticans": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/18060/teucrium-fruticans/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Malva × clementii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/507425/malva-clementii/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Brachyglottis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/86133/brachyglottis-dunedin-group-sunshine/details",
+   "note": "RHS (Sunshine): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Persicaria affinis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/65281/persicaria-affinis/details",
+   "note": "RHS: Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Brunnera macrophylla": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/2433/brunnera-macrophylla/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Lysimachia nummularia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10632/lysimachia-nummularia/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Rudbeckia fulgida": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/112261/rudbeckia-fulgida/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Rudbeckia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/112261/rudbeckia-fulgida/details",
+   "note": "genus from R. fulgida (RHS: Acid, Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Sarcococca confusa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/16452/sarcococca-confusa/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Ilex aquifolium": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/9087/ilex-aquifolium/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Callicarpa bodinieri": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/99513/callicarpa-bodinieri/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Viburnum davidii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/18892/viburnum-davidii/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Viburnum plicatum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/41485/i-viburnum-plicatum-i-f-i-plicatum-i/details",
+   "note": "RHS (f. plicatum and cultivars): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Luma apiculata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/19921/i-luma-apiculata-i/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Santolina chamaecyparissus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/19856/santolina-chamaecyparissus/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Myrtus communis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/details?plantid=1305",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Olearia × haastii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/94555/olearia-haastii/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Mentha × piperita": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/11050/mentha-x-piperita/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Garrya elliptica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/7609/garrya-elliptica/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Chimonanthus praecox": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/29215/chimonanthus-praecox/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Stachyurus praecox": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/17726/stachyurus-praecox/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Convolvulus cneorum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/4333/convolvulus-cneorum/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Bergenia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/2209/bergenia-cordifolia/details",
+   "note": "RHS (B. cordifolia): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Stachys byzantina": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/94455/stachys-byzantina-silver-carpet/details",
+   "note": "RHS (Silver Carpet): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Jacobaea maritima": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/353991/jacobaea-maritima-silver-dust/details",
+   "note": "RHS (Silver Dust): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Digitalis purpurea": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/5862/digitalis-purpurea/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Primula vialii": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/42021/primula-vialii-so/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Bistorta amplexicaulis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/204192/bistorta-amplexicaulis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Salvia × jamensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/134570/salvia-%C3%97-jamensis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cyclamen coum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/5135/cyclamen-coum/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Loropetalum chinense": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10535/loropetalum-chinense/details",
+   "note": "RHS: Acid to Neutral; not shallow chalk",
+   "at": "2026-12-08"
+  },
+  "Ophiopogon planiscapus": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/93120/ophiopogon-planiscapus-nigrescens/details",
+   "note": "RHS (Nigrescens): Acid to Neutral",
+   "at": "2026-12-08"
+  },
+  "Helenium": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/33993/helenium-autumnale/details",
+   "note": "RHS (H. autumnale): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Bellis perennis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/94326/bellis-perennis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Skimmia × confusa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/85295/skimmia-confusa-kew-green-(m)/details",
+   "note": "RHS (Kew Green): Acid, Alkaline or Neutral; skimmias not acid-loving",
+   "at": "2026-12-08"
+  },
+  "Nerine bowdenii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/11514/nerine-bowdenii/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Ilex × altaclerensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/99486/ilex-altaclerensis-hendersonii-(f)/details",
+   "note": "RHS cultivars: Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Nepeta": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/52221/nepeta-%C3%97-faassenii/details",
+   "note": "RHS (N. × faassenii): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Coreopsis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/4369/coreopsis-verticillata/details",
+   "note": "RHS (C. verticillata): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Stipa tenuissima": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/105696/stipa-tenuissima-pony-tails/details",
+   "note": "RHS (Pony Tails): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Amsonia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/1096/amsonia-tabernaemontana/details",
+   "note": "RHS (A. tabernaemontana): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Vinca major": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/18969/vinca-major/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Symphyotrichum novae-angliae": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/339971/symphyotrichum-novae-angliae-barr-s-pink/details",
+   "note": "RHS cultivars: Acid, Alkaline, Neutral (James Ritchie neutral to alkaline)",
+   "at": "2026-12-08"
+  },
+  "Polygala myrtifolia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/20908/polygala-myrtifolia/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Polygala": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/20908/polygala-myrtifolia/details",
+   "note": "genus from P. myrtifolia (RHS: Acid, Alkaline or Neutral)",
+   "at": "2026-12-08"
+  },
+  "Cynara cardunculus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/76926/cynara-cardunculus/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Crocosmia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/91289/crocosmia-lucifer/details",
+   "note": "RHS (Lucifer): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Crocosmia × crocosmiiflora": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/91289/crocosmia-lucifer/details",
+   "note": "RHS Crocosmia (Lucifer): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Osteospermum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/75740/osteospermum-jucundum/details",
+   "note": "RHS (O. jucundum): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Osteospermum ecklonis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/75740/osteospermum-jucundum/details",
+   "note": "RHS (O. jucundum, same genus): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Gentiana": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/7765/i-gentiana-asclepiadea-i/details",
+   "note": "RHS (G. asclepiadea): Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Phoenix canariensis": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/12767/phoenix-canariensis/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Schisandra sphenanthera": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/16807/schisandra-sphenanthera/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Acer platanoides": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/89715/acer-platanoides-crimson-king/details",
+   "note": "RHS (Crimson King): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Acer negundo": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/26059/acer-negundo-flamingo-v/details",
+   "note": "RHS (Flamingo): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Lycianthes rantonnetii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/57749/i-lycianthes-rantonnetii-i/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hibiscus trionum": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/85324/hibiscus-trionum/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Phytolacca americana": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/12895/phytolacca-americana/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Agave americana": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/95075/agave-americana/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Pyrus calleryana": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/89839/pyrus-calleryana-chanticleer/details",
+   "note": "RHS (Chanticleer): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Sedum spurium": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/17005/sedum-spurium/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Echium candicans": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/6290/echium-candicans/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Helleborus × sternii": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/89850/helleborus-x-sternii/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Carex brunnea": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/114492/carex-brunnea/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Lonicera × heckrottii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/92647/lonicera-heckrottii/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Lamium maculatum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/189437/lamium-maculatum-purple-dragon/details",
+   "note": "RHS (Purple Dragon): Neutral, Acid or Alkaline",
+   "at": "2026-12-08"
+  },
+  "Phormium tenax": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/12791/phormium-tenax/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Penstemon": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/224492/penstemon-campanulatus-garnet/details",
+   "note": "RHS (Garnet): Acid, Alkaline or Neutral; RHS trial notes very alkaline soil hurt performance",
+   "at": "2026-12-08"
+  },
+  "Schizophragma integrifolium": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/16816/i-schizophragma-integrifolium-i/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Yucca filamentosa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/19164/yucca-filamentosa/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Vitis coignetiae": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/19030/vitis-coignetiae/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hedera algeriensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/62321/i-hedera-algeriensis-i-ravensholst/details",
+   "note": "RHS (Ravensholst): Acid, Alkaline or Neutral; RHS suggests it for acid conditions",
+   "at": "2026-12-08"
+  },
+  "Diervilla × splendens": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/62526/diervilla-splendens/details",
+   "note": "RHS: Acid, Alkaline, Neutral",
+   "at": "2026-12-08"
+  },
+  "Helichrysum italicum": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/34062/i-helichrysum-italicum-i/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cotoneaster × suecicus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/82394/cotoneaster-x-suecicus-skogholm/details",
+   "note": "RHS cultivars: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Polemonium": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/13380/polemonium-caeruleum/details",
+   "note": "RHS (P. caeruleum): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Lavandula canariensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/9880/lavandula-canariensis/details",
+   "note": "RHS: Acid, Alkaline or Neutral; ideally slightly alkaline",
+   "at": "2026-12-08"
+  },
+  "Cytisus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/31011/cytisus-%C3%97-praecox/details",
+   "note": "RHS (C. × praecox): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hypericum × hidcoteense": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/332180/hypericum-x-hidcoteense-hidcote/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Ilex × meserveae": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/252060/ilex-meserveae-castle-wall-(-hecken-star-pbr)-(m)/details",
+   "note": "RHS (Castle Wall): Neutral or Acid",
+   "at": "2026-12-08"
+  },
+  "Chitalpa × tashkentensis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://rhs.org.uk/plants/149361/x-chitalpa-tashkentensis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Cuphea hyssopifolia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/5036/cuphea-hyssopifolia/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Olearia phlogopappa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/45734/olearia-phlogopappa-combers-blue/details",
+   "note": "RHS cultivars: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Lewisia": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/10041/lewisia-cotyledon/details",
+   "note": "RHS (L. cotyledon): Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Clerodendrum bungei": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/29541/clerodendrum-bungei/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Pinus thunbergii": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/13148/pinus-thunbergii/details",
+   "note": "RHS: Acid, Neutral or Alkaline",
+   "at": "2026-12-08"
+  },
+  "Fallopia baldschuanica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/7143/fallopia-baldschuanica/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Trachycarpus fortunei": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/18291/trachycarpus-fortunei/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Melianthus major": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/84304/melianthus-major/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Fargesia rufa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/137830/fargesia-rufa/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Sarcococca ruscifolia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/23542/sarcococca-ruscifolia/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Daphne bholua": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/5311/daphne-bholua/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Chaenomeles × superba": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/99752/chaenomeles-x-superba/details",
+   "note": "RHS: Acid, Alkaline or Neutral; may be chlorotic on very alkaline soil",
+   "at": "2026-12-08"
+  },
+  "Kolkwitzia amabilis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/9780/kolkwitzia-amabilis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Deutzia gracilis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/5661/deutzia-gracilis/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Ribes sanguineum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/15885/ribes-sanguineum/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Gleditsia triacanthos": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/98663/gleditsia-triacanthos-f-inermis-sunburst/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Wisteria floribunda": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/19123/wisteria-floribunda/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hedera colchica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/8383/hedera-colchica/details",
+   "note": "RHS: best in alkaline soil but tolerates acidic",
+   "at": "2026-12-08"
+  },
+  "Akebia quinata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/747/i-akebia-quinata-i/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Hakonechloa macra": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/198566/hakonechloa-macra-all-gold/details",
+   "note": "RHS (All Gold): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Laburnum × watereri": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/105654/laburnum-%C3%97-watereri/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Kerria japonica": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/details?plantid=1092",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Betula utilis": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/100356/i-betula-utilis-i/details",
+   "note": "RHS: Acid, Alkaline or Neutral (jacquemontii cultivars best in acid or neutral)",
+   "at": "2026-12-08"
+  },
+  "Crataegus laevigata": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/93812/crataegus-laevigata-pauls-scarlet/details",
+   "note": "RHS (Pauls Scarlet): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Jasminum nudiflorum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/9452/jasminum-nudiflorum/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Actinidia kolomikta": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/413/actinidia-kolomikta/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Erysimum cheiri": {
+   "classes": "NK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/89218/erysimum-cheiri/details",
+   "note": "RHS: Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Pittosporum tobira": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/13205/pittosporum-tobira/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Magnolia": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+   "note": "RHS magnolia guide: most prefer acidic to neutral soil; some tolerate alkaline",
+   "at": "2026-12-08"
+  },
+  "Camellia": {
+   "classes": "A",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/camellia/growing-guide",
+   "note": "RHS camellia guide: ericaceous, needs acid soil (pH below 7)",
+   "at": "2026-12-08"
+  },
+  "Buddleja": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/28097/buddleja-hybrid/details",
+   "note": "RHS Buddleja hybrid: Neutral, Alkaline or Acid",
+   "at": "2026-12-08"
+  },
+  "Salvia": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/208839/salvia-hot-lips/details",
+   "note": "RHS (Hot Lips): Acid, Alkaline or Neutral; salvias dislike very acidic soil",
+   "at": "2026-12-08"
+  },
+  "Agastache": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/109004/agastache-blue-fortune/details",
+   "note": "RHS (Blue Fortune): Acid, Alkaline or Neutral; best alkaline, tolerates poor acid",
+   "at": "2026-12-08"
+  },
+  "Festuca glauca": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/359845/festuca-glauca-blue-select/details",
+   "note": "RHS (Blue Select): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Lobelia × speciosa": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/92384/lobelia-x-speciosa/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Passiflora": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/12356/i-passiflora-caerulea-i/details",
+   "note": "RHS (P. caerulea): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Nerium oleander": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Chamaerops humilis": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/3695/chamaerops-humilis/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Phyllostachys nigra": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/12869/phyllostachys-nigra/details",
+   "note": "RHS: Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Lilium formosanum": {
+   "classes": "A",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/98000/lilium-formosanum-var-pricei-ixb-a/details",
+   "note": "RHS (var. pricei): Acid",
+   "at": "2026-12-08"
+  },
+  "Euonymus europaeus": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/99750/euonymus-europaeus-red-cascade/details",
+   "note": "RHS (Red Cascade): Acid, Alkaline or Neutral",
+   "at": "2026-12-08"
+  },
+  "Acer griseum": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/197/acer-griseum/details",
+   "note": "RHS: Acid, Alkaline or Neutral; best neutral to slightly acid",
+   "at": "2026-12-08"
+  },
+  "Picea pungens": {
+   "classes": "AN",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/12974/picea-pungens/details",
+   "note": "RHS: Acid or Neutral",
+   "at": "2026-12-08"
+  },
+  "Tamarix ramosissima": {
+   "classes": "ANK",
+   "range": null,
+   "url": "https://www.rhs.org.uk/plants/105035/tamarix-ramosissima-summer-glow/details",
+   "note": "RHS (Summer Glow): Acid, Alkaline or Neutral; dislikes shallow chalk",
+   "at": "2026-12-08"
+  }
+ }
+}
